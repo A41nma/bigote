@@ -1,0 +1,74 @@
+.bigote{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    position: absolute;
+    color: rgb(148, 145, 141);
+    
+    box-shadow: 
+    150px 240px 0 0 currentColor ,
+    300px 240px 0 0 currentColor;
+
+    
+}
+.bigote::before{
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+.bigote::after {
+    content: "";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    
+    border-radius: 0 0 100%;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+.cabeza{
+width:620px;
+height: 620px;
+background-color: pink;
+border-radius: 100% 100% 100% 100%;
+
+}
+.sombrero {
+    width: 350px;
+    height: 60px;
+    background-color: #333;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 135px;
+}
+.sombrero::before {
+    content: "";
+    position: absolute;
+    bottom: 20px;
+    left: 75px;
+    width: 200px;
+    height: 150px;
+    background-color: #333;
+    border-radius: 50% 50% 0 0;
+}
+.ojos {
+    width: 25px;
+    height: 25px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 200px;
+    left: 210px;
+    box-shadow: 180px 0 0 0 black;}
